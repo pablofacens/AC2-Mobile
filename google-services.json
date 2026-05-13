@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "597653180691",
+    "project_id": "ac2-firebase-a52e2",
+    "storage_bucket": "ac2-firebase-a52e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:597653180691:android:41f029c1d1d2cc90cdcae6",
+        "android_client_info": {
+          "package_name": "br.com.ac2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBD50ewn9_eCXvb8xQ56axdNAz21B6f7Oo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
